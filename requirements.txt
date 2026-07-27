@@ -1,0 +1,16 @@
+Flask==3.1.2
+
+langchain==0.3.27
+langchain-core==0.3.74
+langchain-community==0.3.27
+langchain-text-splitters==0.3.9
+langchain-google-genai==2.1.9
+langchain-pinecone==0.2.11
+
+langgraph==0.6.6
+
+pinecone==7.3.0
+
+pypdf==6.0.0
+
+python-dotenv==1.1.1
